@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GuardRec</string>
+    <string name="app_lock_service_label">GuardRec App Lock</string>
+    <string name="app_lock_service_description">Detects when a locked app opens and shows the GuardRec PIN screen.</string>
+
+    <string name="screen_recorder_title">Screen recorder</string>
+    <string name="screen_recorder_idle">Ready to record your screen.</string>
+    <string name="screen_recorder_active">Recording in progress…</string>
+    <string name="start_recording">Start recording</string>
+    <string name="stop_recording">Stop recording</string>
+    <string name="record_audio">Record microphone audio</string>
+    <string name="recordings_title">Recordings</string>
+    <string name="no_recordings">No recordings yet. Start a recording and it will appear here.</string>
+
+    <string name="app_lock_title">App lock</string>
+    <string name="app_lock_pin_missing">No PIN set. Set a PIN, then choose the apps to lock.</string>
+    <string name="app_lock_pin_set">PIN is set. Choose the apps to lock below.</string>
+    <string name="app_lock_service_on">App lock service is ON.</string>
+    <string name="app_lock_service_off">App lock service is OFF. Enable it in Accessibility settings.</string>
+    <string name="set_or_change_pin">Set or change PIN</string>
+    <string name="enable_app_lock_service">Enable app lock service</string>
+    <string name="locked_apps_title">Locked apps</string>
+    <string name="no_apps">No launchable apps found.</string>
+
+    <string name="recording_channel_name">Screen recording</string>
+    <string name="recording_channel_description">Shows an ongoing notification while the screen is being recorded.</string>
+    <string name="recording_notification_title">Recording your screen</string>
+    <string name="recording_notification_text">Tap Stop to finish the recording.</string>
+
+    <string name="app_locked_title">App locked</string>
+    <string name="locked_app_message">%1$s is locked. Enter your PIN to continue.</string>
+    <string name="enter_pin">Enter PIN</string>
+    <string name="unlock">Unlock</string>
+    <string name="incorrect_pin">Incorrect PIN. Try again.</string>
+
+    <string name="play">Play</string>
+    <string name="share">Share</string>
+    <string name="delete">Delete</string>
+    <string name="delete_recording_title">Delete recording?</string>
+    <string name="delete_recording_message">This will permanently delete the video file.</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="pin_dialog_title_set">Set app lock PIN</string>
+    <string name="pin_dialog_title_change">Change app lock PIN</string>
+    <string name="current_pin">Current PIN</string>
+    <string name="new_pin">New PIN (4–6 digits)</string>
+    <string name="confirm_pin">Confirm new PIN</string>
+    <string name="save">Save</string>
+    <string name="pin_error_length">PIN must be 4 to 6 digits.</string>
+    <string name="pin_error_mismatch">The PINs do not match.</string>
+    <string name="pin_error_current">Current PIN is incorrect.</string>
+    <string name="pin_set_success">PIN saved.</string>
+    <string name="pin_changed_success">PIN changed.</string>
+
+    <string name="accessibility_dialog_title">Enable app lock service</string>
+    <string name="accessibility_dialog_message">Android requires you to turn on the GuardRec App Lock accessibility service manually. Open Accessibility settings, find “GuardRec App Lock”, and turn it on. The service only reads which app is in the foreground so it can show the lock screen.</string>
+    <string name="open_settings">Open settings</string>
+    <string name="accessibility_enabled_toast">App lock service is enabled.</string>
+    <string name="app_lock_needs_pin">Set a PIN first.</string>
+    <string name="app_lock_needs_service">Enable the app lock service first.</string>
+
+    <string name="recording_started">Recording started.</string>
+    <string name="recording_stopped">Recording saved.</string>
+    <string name="recording_failed">Could not start recording.</string>
+    <string name="permission_denied">Permission denied. Recording was not started.</string>
+    <string name="audio_permission_denied">Microphone permission denied. Audio recording is off.</string>
+    <string name="share_recording">Share recording</string>
+    <string name="play_recording">Play recording</string>
+    <string name="no_video_app">No app found to play this video.</string>
+
+    <!-- Recording quality -->
+    <string name="recording_quality_title">Recording quality</string>
+    <string name="recording_quality_hint">Resolution and bitrate for new recordings. Higher settings use more storage.</string>
+
+    <!-- Lock timeout -->
+    <string name="relock_timeout_title">Re-lock after screen off</string>
+    <string name="relock_timeout_hint">How long an unlocked app stays unlocked after the screen turns off.</string>
+
+    <!-- Recovery -->
+    <string name="forgot_pin">Forgot PIN?</string>
+    <string name="recovery_title">Recover PIN</string>
+    <string name="recovery_subtitle">Choose one of the methods you set up to reset your PIN.</string>
+    <string name="recovery_section_title">PIN recovery</string>
+    <string name="recovery_section_hint">Set up a recovery password, email code, or fingerprint so you can reset a forgotten PIN.</string>
+    <string name="recovery_configure">Set up recovery</string>
+    <string name="recovery_summary">Password: %1$s \u00b7 Email code: %2$s \u00b7 Fingerprint: %3$s</string>
+    <string name="recovery_on">on</string>
+    <string name="recovery_off">off</string>
+    <string name="recovery_saved">Recovery settings saved.</string>
+    <string name="recovery_password_title">Recovery password</string>
+    <string name="recovery_password_hint">Recovery password</string>
+    <string name="recovery_password_set">Recovery password is set.</string>
+    <string name="recovery_password_not_set">No recovery password set.</string>
+    <string name="recovery_use_password">Use recovery password</string>
+    <string name="recovery_enter_password">Enter your recovery password.</string>
+    <string name="recovery_wrong_password">Wrong recovery password.</string>
+    <string name="recovery_email_title">Email code</string>
+    <string name="recovery_email_hint">Recovery email address</string>
+    <string name="recovery_email_set">Email code is set up.</string>
+    <string name="recovery_email_not_set">Email code is not set up.</string>
+    <string name="recovery_smtp_host_hint">SMTP host (e.g. smtp.gmail.com)</string>
+    <string name="recovery_smtp_port_hint">SMTP port (e.g. 587)</string>
+    <string name="recovery_smtp_user_hint">SMTP username / sender address</string>
+    <string name="recovery_smtp_pass_hint">SMTP password or app password</string>
+    <string name="recovery_send_code">Send code to my email</string>
+    <string name="recovery_otp_hint">6-digit code</string>
+    <string name="recovery_verify_code">Verify code</string>
+    <string name="recovery_sending_code">Sending code\u2026</string>
+    <string name="recovery_code_sent">Code sent. Check your email.</string>
+    <string name="recovery_code_failed">Could not send the code. Check your SMTP settings.</string>
+    <string name="recovery_enter_code">Enter the 6-digit code.</string>
+    <string name="recovery_wrong_code">Wrong or expired code.</string>
+    <string name="recovery_fingerprint_title">Fingerprint</string>
+    <string name="recovery_fingerprint_set">Fingerprint unlock is on.</string>
+    <string name="recovery_fingerprint_not_set">Fingerprint unlock is off.</string>
+    <string name="recovery_fingerprint_toggle">Allow fingerprint to recover PIN</string>
+    <string name="recovery_use_fingerprint">Use fingerprint</string>
+    <string name="recovery_fingerprint_prompt">Touch the sensor to recover your PIN</string>
+    <string name="recovery_fingerprint_unavailable">Fingerprint is not available on this device.</string>
+    <string name="recovery_set_new_pin">Set a new PIN</string>
+
+    <!-- Remove lock / uninstall -->
+    <string name="remove_lock_and_uninstall">Remove lock and uninstall</string>
+    <string name="remove_lock_hint">Removes the PIN, recovery settings and all locked apps, then opens the uninstall screen.</string>
+    <string name="remove_lock_title">Remove lock and uninstall?</string>
+    <string name="remove_lock_message">This clears your PIN, recovery settings and every locked app, then opens Android\u2019s uninstall screen. Locked apps will no longer be protected.</string>
+    <string name="remove_lock_confirm">Remove and uninstall</string>
+    <string name="remove_lock_done">Lock removed. Confirm the uninstall in the next screen.</string>
+</resources>

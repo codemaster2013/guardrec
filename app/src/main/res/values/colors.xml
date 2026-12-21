@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#4F7CFF</color>
+    <color name="brand_dark">#2E56C8</color>
+    <color name="background">#F4F6FB</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#12151C</color>
+    <color name="text_secondary">#5B6472</color>
+    <color name="danger">#D93F3F</color>
+    <color name="border">#E3E6EE</color>
+    <color name="overlay_background">#E6000000</color>
+    <color name="ic_launcher_background">#4F7CFF</color>
+</resources>
